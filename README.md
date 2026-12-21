@@ -32,6 +32,6 @@ The website for EngHacks 2027.
 
 ## 👥 Team
 - Juyeon Lee: Frontend
-- Owen: Frontend
+- Owen Lee: Frontend
 - Amshanaa: Frontend
 - Matthew: Backend
