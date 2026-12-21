@@ -1,16 +1,37 @@
-# React + Vite
+# EngHacks 2027 Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+The website for EngHacks 2027.
 
-Currently, two official plugins are available:
+## 🎨 Design
+- Wireframes: [Figma](https://www.figma.com/design/UGlZ4YHdErDor96ZF6eHpY/Hackathon-Website?node-id=1-2)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠 Tech Stack
+- React + Vite
+- ESLint
 
-## React Compiler
+## 🚀 Getting Started
+1. Clone the repo
+   ```bash
+   git clone https://github.com/jlee1050/EngHacks2027.git
+   cd EngHacks2027
+   ```
+2. Install packages
+   ```bash
+   npm install
+   ```
+3. Run the dev server
+   ```bash
+   npm run dev
+   ```
+   Open http://localhost:5173
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🌿 Branch Rules
+- `main` = final version (don't push directly)
+- Make a new branch for each feature: `feature/page-name`
+- Open a Pull Request to merge into `main`
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 👥 Team
+- Juyeon Lee: Frontend
+- Owen: Frontend
+- Amshanaa: Frontend
+- Matthew: Backend
