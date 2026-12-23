@@ -1,5 +1,13 @@
 :root {
   --navy: #0B1F4B;
+  --mint: #2EC4B6;
+  --mint-bright: #5FE0D3;
+  --mint-pale: #BFF3EC;
+  --teal-dark: #0E7C86;
+  --tree: #2C7DA0;
+  --tree-dark: #17607A;
+  --trunk: #5B3A29;
+  --white: #FFFFFF;
   --font-pixel: 'Press Start 2P', monospace;
   --font-body: 'Space Mono', monospace;
 }
