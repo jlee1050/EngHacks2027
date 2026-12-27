@@ -1,0 +1,17 @@
+<svg width="1720" height="360" viewBox="0 0 1720 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 360L257.6 30L560 360H0Z" fill="#8FC4EE"/>
+<path d="M257.6 30L360.416 142.2L318.528 112.5L280.448 155.4L236.656 115.8L198.576 152.1L170.016 142.2L257.6 30Z" fill="#F4FBFF"/>
+<path d="M430 360L669.2 80L950 360H430Z" fill="#9ACBF0"/>
+<path d="M669.2 80L764.672 175.2L725.776 150L690.416 186.4L649.752 152.8L614.392 183.6L587.872 175.2L669.2 80Z" fill="#F4FBFF"/>
+<path d="M800 360L1076 0L1400 360H800Z" fill="#8FC4EE"/>
+<path d="M1076 0L1186.16 122.4L1141.28 90L1100.48 136.8L1053.56 93.6L1012.76 133.2L982.16 122.4L1076 0Z" fill="#F4FBFF"/>
+<path d="M1200 360L1439.2 60L1720 360H1200Z" fill="#9ACBF0"/>
+<path d="M1439.2 60L1534.67 162L1495.78 135L1460.42 174L1419.75 138L1384.39 171L1357.87 162L1439.2 60Z" fill="#F4FBFF"/>
+<rect x="100" y="90" width="1440" height="260" fill="url(#paint0_linear_50_147)"/>
+<defs>
+<linearGradient id="paint0_linear_50_147" x1="820" y1="90" x2="820" y2="350" gradientUnits="userSpaceOnUse">
+<stop stop-color="white" stop-opacity="0"/>
+<stop offset="1" stop-color="white" stop-opacity="0.6"/>
+</linearGradient>
+</defs>
+</svg>

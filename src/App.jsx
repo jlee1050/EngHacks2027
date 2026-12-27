@@ -13,7 +13,6 @@ function App() {
     <>
       <Navbar />
       <main>
-        <h1>EngHacks 2027</h1>
         <Hero />
         <About />
         <Streams />
