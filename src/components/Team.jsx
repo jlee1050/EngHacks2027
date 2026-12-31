@@ -2,14 +2,14 @@ import './Team.css'
 
 // placeholder names until this year's team and photos are confirmed
 const members = [
-    { name: 'Name Surname', role: 'Overall Chair' },
-    { name: 'Name Surname', role: 'Overall Chair' },
+    { name: 'Name Surname', role: 'Commissioner' },
+    { name: 'Name Surname', role: 'Commissioner' },
     { name: 'Name Surname', role: 'Software Director' },
     { name: 'Name Surname', role: 'Hardware Director' },
     { name: 'Name Surname', role: 'Integrated Director' },
-    { name: 'Name Surname', role: 'Sustainability Director' },
-    { name: 'Name Surname', role: 'Logistics Director' },
-    { name: 'Name Surname', role: 'Sponsorship Director' },
+    { name: 'Name Surname', role: 'CAGE/CHE Director' },
+    { name: 'Name Surname', role: 'Marketing Director' },
+    { name: 'Name Surname', role: 'VPSL' },
 ]
 
 function Team() {
