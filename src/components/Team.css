@@ -2,8 +2,7 @@
   --u: calc(100vw / 1440);
   overflow: hidden;
   position: relative;
-  min-height: calc(800 * var(--u));
-  padding: 70px 24px;
+  padding: 70px 0 30px;
   scroll-margin-top: 72px;
   color: var(--white);
   text-align: center;
@@ -40,7 +39,7 @@
 
 .team-title,
 .team-subtitle,
-.team-grid {
+.team-scroller {
   position: relative;
 }
 
@@ -51,21 +50,42 @@
 }
 
 .team-subtitle {
-  margin: 40px 0;
+  margin: 40px 24px;
   font-size: 20px;
   line-height: 30px;
 }
 
-.team-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+/* bottom padding leaves room for the card shadows */
+.team-scroller {
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+
+.team-track {
+  display: flex;
+  width: max-content;
+  animation: team-scroll 90s linear infinite;
+}
+
+.team-scroller:hover .team-track {
+  animation-play-state: paused;
+}
+
+.team-list {
+  display: flex;
   gap: 30px;
-  max-width: 1170px;
-  margin: 0 auto;
+  padding-right: 30px;
   list-style: none;
 }
 
+@keyframes team-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 .team-card {
+  width: 270px;
   min-height: 240px;
   padding: 20.5px 8px;
   border: 1.5px solid rgba(255, 255, 255, 0.7);
@@ -101,13 +121,21 @@
 }
 
 @media (max-width: 900px) {
-  .team-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 14px;
+  .team-card {
+    width: 220px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-scroller {
+    overflow-x: auto;
   }
 
-  .team-role {
-    font-size: 12px;
-    letter-spacing: 1px;
+  .team-track {
+    animation: none;
+  }
+
+  .team-list[aria-hidden='true'] {
+    display: none;
   }
 }

@@ -4,11 +4,21 @@ import './Team.css'
 const members = [
     { name: 'Name Surname', role: 'Commissioner' },
     { name: 'Name Surname', role: 'Commissioner' },
-    { name: 'Name Surname', role: 'Software Director' },
+    { name: 'Name Surname', role: 'Software/Front-End Director' },
+    { name: 'Name Surname', role: 'Software/Front-End Director' },
+    { name: 'Name Surname', role: 'Front-End Director' },
+    { name: 'Name Surname', role: 'Back-End Director' },
+    { name: 'Name Surname', role: 'Hardware Director' },
+    { name: 'Name Surname', role: 'Hardware Director' },
     { name: 'Name Surname', role: 'Hardware Director' },
     { name: 'Name Surname', role: 'Integrated Director' },
+    { name: 'Name Surname', role: 'Integrated Director' },
+    { name: 'Name Surname', role: 'Integrated Director' },
+    { name: 'Name Surname', role: 'CAGE/CHE Director' },
     { name: 'Name Surname', role: 'CAGE/CHE Director' },
     { name: 'Name Surname', role: 'Marketing Director' },
+    { name: 'Name Surname', role: 'Marketing Director' },
+    { name: 'Name Surname', role: 'VPSL' },
     { name: 'Name Surname', role: 'VPSL' },
 ]
 
@@ -21,15 +31,22 @@ function Team() {
             <h2 className="team-title">Meet the team</h2>
             <p className="team-subtitle">The people behind the weekend.</p>
 
-            <ul className="team-grid">
-                {members.map(({ name, role }, i) => (
-                    <li key={i} className="team-card">
-                        <div className="team-avatar"></div>
-                        <h3 className="team-name">{name}</h3>
-                        <p className="team-role">{role}</p>
-                    </li>
-                ))}
-            </ul>
+            <div className="team-scroller">
+                <div className="team-track">
+                    {/* the second, hidden copy makes the loop seamless */}
+                    {[false, true].map((isCopy) => (
+                        <ul key={String(isCopy)} className="team-list" aria-hidden={isCopy}>
+                            {members.map(({ name, role }, i) => (
+                                <li key={i} className="team-card">
+                                    <div className="team-avatar"></div>
+                                    <h3 className="team-name">{name}</h3>
+                                    <p className="team-role">{role}</p>
+                                </li>
+                            ))}
+                        </ul>
+                    ))}
+                </div>
+            </div>
         </section>
     )
 }
