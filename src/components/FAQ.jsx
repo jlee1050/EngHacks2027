@@ -4,12 +4,14 @@ import penguin from '../assets/faq/penguin-peek.png'
 import tree from '../assets/faq/tree.svg'
 
 const faqs = [
-    { q: 'Who can participate?', a: 'Any undergraduate engineering student at the University of Waterloo, regardless of year or program.' },
-    { q: 'When and where is it?', a: 'March 2027, in person at the University of Waterloo. Exact dates and location are coming soon.' },
-    { q: 'How big can teams be?', a: 'Team size details are coming soon.' },
-    { q: 'What should I bring?', a: 'A full packing list is coming soon.' },
-    { q: 'Is there a virtual option?', a: 'No, EngHacks 2027 is fully in person.' },
-    { q: 'How do I apply?', a: 'Use the Apply button at the top of the page.' },
+    { q: 'Who can participate?', a: 'Any undergraduate engineering student at the University of Waterloo, regardless of year or program. Students on co-op or an off-term are welcome too.' },
+    { q: 'When and where is it?', a: 'March 2027, in person at the University of Waterloo. Exact dates and buildings are coming soon.' },
+    { q: 'How big can teams be?', a: 'Teams can have 1 to 4 people. Full teams get priority when sign-ups open.' },
+    { q: 'What should I bring?', a: 'Your laptop, a charger and any accessibility items you need. We provide all tools and materials, and bringing your own competition materials leads to disqualification. The event runs over multiple days but not overnight, and submissions are due Saturday night.' },
+    { q: 'Is there a virtual option?', a: 'No, all EngHacks events take place in person.' },
+    { q: 'What if this is my first hackathon?', a: 'You will fit right in! Every stream is designed to be fun and challenging at any experience level.' },
+    { q: 'Can I switch streams?', a: 'Possibly, if there is space, up until the day of the event. Once EngHacks starts, switching is closed.' },
+    { q: 'How do I apply?', a: 'Use the Apply button at the top of the page. Spots are first come, first served, with priority for full teams.' },
 ]
 
 function FAQ() {
