@@ -1,0 +1,141 @@
+.team {
+  --u: calc(100vw / 1440);
+  overflow: hidden;
+  position: relative;
+  padding: 70px 0 30px;
+  scroll-margin-top: 72px;
+  color: var(--white);
+  text-align: center;
+  background:
+    url('../assets/team/stars.svg') top center / max(100%, 900px) auto,
+    linear-gradient(to bottom, #162A6A, #0F2155);
+}
+
+.team-aurora {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(calc(35 * var(--u)));
+}
+
+.team-aurora-teal {
+  left: calc(200 * var(--u));
+  top: calc(16 * var(--u));
+  width: calc(1000 * var(--u));
+  height: calc(220 * var(--u));
+  background: var(--mint);
+  opacity: 0.35;
+  transform: rotate(5deg);
+}
+
+.team-aurora-violet {
+  left: calc(500 * var(--u));
+  top: calc(228 * var(--u));
+  width: calc(800 * var(--u));
+  height: calc(200 * var(--u));
+  background: #8A9BFF;
+  opacity: 0.25;
+  transform: rotate(-4deg);
+}
+
+.team-title,
+.team-subtitle,
+.team-scroller {
+  position: relative;
+}
+
+.team-title {
+  font-size: min(40px, 6.5vw);
+  font-weight: 400;
+  line-height: 1;
+}
+
+.team-subtitle {
+  margin: 40px 24px;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+/* bottom padding leaves room for the card shadows */
+.team-scroller {
+  overflow: hidden;
+  padding-bottom: 40px;
+}
+
+.team-track {
+  display: flex;
+  width: max-content;
+  animation: team-scroll 90s linear infinite;
+}
+
+.team-scroller:hover .team-track {
+  animation-play-state: paused;
+}
+
+.team-list {
+  display: flex;
+  gap: 30px;
+  padding-right: 30px;
+  list-style: none;
+}
+
+@keyframes team-scroll {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.team-card {
+  width: 270px;
+  min-height: 240px;
+  padding: 20.5px 8px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.16);
+  backdrop-filter: blur(9px);
+  box-shadow: 0 10px 28px rgba(10, 31, 77, 0.22);
+}
+
+.team-avatar {
+  width: 110px;
+  height: 110px;
+  margin: 0 auto 18px;
+  border: 3px solid var(--white);
+  border-radius: 50%;
+  background: linear-gradient(to bottom, #7FE3D6, #2E7FE0);
+}
+
+.team-name {
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 27px;
+}
+
+.team-role {
+  margin-top: 9px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 19px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--mint-bright);
+}
+
+@media (max-width: 900px) {
+  .team-card {
+    width: 220px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-scroller {
+    overflow-x: auto;
+  }
+
+  .team-track {
+    animation: none;
+  }
+
+  .team-list[aria-hidden='true'] {
+    display: none;
+  }
+}
