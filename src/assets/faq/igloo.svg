@@ -1,0 +1,37 @@
+<svg width="500" height="300" viewBox="0 0 500 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path opacity="0.45" d="M250 292C379.787 292 485 283.941 485 274C485 264.059 379.787 256 250 256C120.213 256 15 264.059 15 274C15 283.941 120.213 292 250 292Z" fill="#8FA9DE"/>
+<path d="M30 270C30 215.631 53.1785 163.488 94.4365 125.043C135.695 86.5981 191.652 65 250 65C308.348 65 364.306 86.5981 405.564 125.043C446.822 163.488 470 215.631 470 270H30Z" fill="url(#paint0_linear_10_1155)" stroke-width="3" stroke="#8FB8D1"/>
+<mask id="mask0_10_1155" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="30" y="65" width="440" height="205">
+<path d="M30 270C30 215.631 53.1785 163.488 94.4365 125.043C135.695 86.5981 191.652 65 250 65C308.348 65 364.306 86.5981 405.564 125.043C446.822 163.488 470 215.631 470 270H30Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_10_1155)">
+<path d="M0 112H500M0 156H500M0 200H500M0 238H500" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+<path d="M205 65V112M295 65V112" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+<path d="M155 112V156M250 112V156M345 112V156" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+<path d="M105 156V200M200 156V200M300 156V200M395 156V200" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+<path d="M60 200V238M150 200V238M250 200V238M350 200V238M440 200V238" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+<path d="M100 238V275M400 238V275" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+</g>
+<g opacity="0.9">
+<path d="M215 78H240M165 124H200M262 124H290M118 168H150M312 168H345M72 212H100M262 212H290" stroke-width="3" stroke-linecap="round" stroke="white"/>
+</g>
+<path d="M178 272V215C178 178.333 202 160 250 160C298 160 322 178.333 322 215V272H178Z" fill="url(#paint1_linear_10_1155)" stroke-width="3" stroke="#8FB8D1"/>
+<path d="M178 215H200ZM184 190L205 197ZM200 172L215 185ZM232 162L236 180ZM268 162L264 180ZM300 172L285 185ZM316 190L295 197ZM322 215H300Z" fill="black"/>
+<path d="M178 215H200M184 190L205 197M200 172L215 185M232 162L236 180M268 162L264 180M300 172L285 185M316 190L295 197M322 215H300" stroke-width="2.5" stroke-linecap="round" stroke="#8FB8D1"/>
+<path d="M203 272V220C203 198.667 218.667 188 250 188C281.333 188 297 198.667 297 220V272H203Z" fill="url(#paint2_linear_10_1155)"/>
+<path opacity="0.95" d="M250 284C315.17 284 368 279.523 368 274C368 268.477 315.17 264 250 264C184.83 264 132 268.477 132 274C132 279.523 184.83 284 250 284Z" fill="white"/>
+<defs>
+<linearGradient id="paint0_linear_10_1155" x1="30" y1="65" x2="30" y2="270" gradientUnits="userSpaceOnUse">
+<stop stop-color="#E4F4FB"/>
+<stop offset="1" stop-color="#BDDCEE"/>
+</linearGradient>
+<linearGradient id="paint1_linear_10_1155" x1="178" y1="160" x2="178" y2="272" gradientUnits="userSpaceOnUse">
+<stop stop-color="#D3EAF6"/>
+<stop offset="1" stop-color="#AACDE4"/>
+</linearGradient>
+<linearGradient id="paint2_linear_10_1155" x1="203" y1="188" x2="203" y2="272" gradientUnits="userSpaceOnUse">
+<stop stop-color="#1B2F63"/>
+<stop offset="1" stop-color="#0D1A3D"/>
+</linearGradient>
+</defs>
+</svg>
