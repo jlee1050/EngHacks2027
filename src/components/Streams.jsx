@@ -2,6 +2,7 @@ import './Streams.css'
 import gear from '../assets/streams/gear.svg'
 import rings from '../assets/streams/rings.svg'
 import leaf from '../assets/streams/leaf.svg'
+import { useEffect, useRef, useState } from 'react'
 
 const streams = [
     { title: 'Hardware', icon: gear, text: 'Build a mechanical prototype that solves the problem.' },
@@ -11,12 +12,32 @@ const streams = [
 ]
 
 function Streams() {
+    const cardsRef = useRef(null)
+    const [visible, setVisible] = useState(false)
+
+    useEffect(() => {
+        const cards = cardsRef.current
+        // On phones the stacked cards are taller than the screen, so ask for less
+        const amount = 0.9 * Math.min(1, window.innerHeight / cards.offsetHeight)
+
+        const observer = new IntersectionObserver(
+            ([entry]) => {
+                if (entry.intersectionRatio >= amount) {
+                    setVisible(true)
+                    observer.disconnect()
+                }
+            },
+            { threshold: [0, amount] }
+        )
+        observer.observe(cards)
+        return () => observer.disconnect()
+    }, [])
     return (
         <section id="streams" className="streams">
             <h2 className="streams-title">Pick your stream</h2>
             <p className="streams-sub">Four challenges. One weekend.</p>
 
-            <ul className="streams-cards">
+            <ul ref={cardsRef} className={visible ? 'streams-cards is-visible' : 'streams-cards'}>
                 {streams.map(({ title, icon, text }, i) => (
                     <li key={title} className="stream-card">
                         <div className="stream-top">
