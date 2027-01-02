@@ -1,0 +1,106 @@
+.streams {
+  min-height: calc(1200 * 100vw / 1440);
+  padding: 110px 24px;
+  text-align: center;
+  background: linear-gradient(to bottom, #D9EDFB 0%, #C0DCF7 60%, #6780D2 100%);
+}
+
+.streams-title {
+  font-size: 38px;
+  line-height: 1.4;
+}
+
+.streams-sub {
+  margin-top: 28px;
+  font-size: 20px;
+}
+
+.streams-cards {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 300px));
+  justify-content: center;
+  align-items: start;
+  gap: 40px;
+  margin-top: 84px;
+  list-style: none;
+  text-align: left;
+}
+
+.stream-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 430px;
+  padding: 26px 22px 36px;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  border-radius: 24px;
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(9px);
+  box-shadow: 0 10px 28px rgba(10, 31, 77, 0.22);
+}
+
+.stream-card:nth-child(even) {
+  margin-top: 40px;
+}
+
+.stream-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.stream-icon {
+  width: 96px;
+  height: 96px;
+}
+
+.stream-leaf {
+  box-sizing: border-box;
+  padding: 20px;
+  border-radius: 24px;
+  background: var(--mint-pale);
+}
+
+.stream-code {
+  display: grid;
+  place-items: center;
+  border-radius: 24px;
+  background: var(--mint-pale);
+  font-family: var(--font-pixel);
+  font-size: 24px;
+}
+
+.stream-number {
+  margin-top: 12px;
+  font-family: var(--font-pixel);
+  font-size: 22px;
+  color: rgba(11, 31, 75, 0.25);
+}
+
+.stream-card h3 {
+  margin-top: 32px;
+  font-size: 26px;
+  overflow-wrap: anywhere;
+}
+
+.stream-card p {
+  margin-top: 12px;
+  line-height: 26px;
+}
+
+.stream-explore {
+  margin-top: auto;
+  font-weight: 700;
+  color: var(--teal-dark);
+}
+
+@media (max-width: 1200px) {
+  .streams-cards { grid-template-columns: repeat(2, minmax(0, 300px)); }
+}
+
+@media (max-width: 700px) {
+  .streams { padding: 64px 24px; }
+  .streams-title { font-size: 24px; }
+  .streams-cards { grid-template-columns: minmax(0, 300px); margin-top: 48px; }
+  .stream-card { min-height: 360px; }
+  .stream-card:nth-child(even) { margin-top: 0; }
+}
