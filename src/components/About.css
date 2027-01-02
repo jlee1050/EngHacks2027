@@ -1,0 +1,98 @@
+/* Positions come from the 1440 x 900 Figma frame; --u scales them to the screen */
+.about {
+  --u: calc(100vw / 1440);
+  position: relative;
+  overflow: hidden;
+  height: calc(900 * var(--u));
+  background: linear-gradient(to bottom, #EAF7FF 0%, #F4FAFF 60%, #DCEEFC 100%);
+}
+
+.about img {
+  position: absolute;
+}
+
+.about-content {
+  position: absolute;
+  top: calc(250 * var(--u));
+  left: calc(640 * var(--u));
+  width: calc(700 * var(--u));
+}
+
+.about-title {
+  font-size: calc(40 * var(--u));
+  line-height: 1.5;
+}
+
+.about-text {
+  max-width: calc(600 * var(--u));
+  margin-top: calc(60 * var(--u));
+  font-size: calc(20 * var(--u));
+  line-height: 1.6;
+}
+
+.about-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: calc(36 * var(--u));
+  list-style: none;
+}
+
+.about-chips li {
+  padding: 11px 18px;
+  border-radius: 22px;
+  background: var(--mint);
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.about-penguin-slide {
+  left: calc(450 * var(--u));
+  top: calc(116 * var(--u));
+  width: calc(381 * var(--u));
+}
+
+.about-penguin-landed {
+  left: calc(139 * var(--u));
+  top: calc(430 * var(--u));
+  width: calc(186 * var(--u));
+}
+
+.about-tree {
+  height: auto;
+}
+
+.about-tree-1 { left: calc(9 * var(--u)); top: calc(583 * var(--u)); width: calc(102 * var(--u)); }
+.about-tree-2 { left: calc(113 * var(--u)); top: calc(644 * var(--u)); width: calc(75 * var(--u)); }
+.about-tree-3 { left: calc(1242 * var(--u)); top: calc(595 * var(--u)); width: calc(95 * var(--u)); }
+.about-tree-4 { left: calc(1346 * var(--u)); top: calc(656 * var(--u)); width: calc(68 * var(--u)); }
+.about-tree-5 { left: calc(1179 * var(--u)); top: calc(654 * var(--u)); width: calc(61 * var(--u)); }
+.about-tree-6 { left: calc(1239 * var(--u)); top: calc(563 * var(--u)); width: calc(102 * var(--u)); }
+.about-tree-7 { left: calc(1348 * var(--u)); top: calc(580 * var(--u)); width: calc(75 * var(--u)); }
+.about-tree-8 { left: calc(1159 * var(--u)); top: calc(674 * var(--u)); width: calc(61 * var(--u)); }
+
+/* Phones: stack the text above one penguin */
+@media (max-width: 700px) {
+  .about {
+    height: auto;
+    padding: 64px 24px;
+  }
+
+  .about-content {
+    position: static;
+    width: auto;
+  }
+
+  .about-title { font-size: 26px; }
+  .about-text { margin-top: 24px; font-size: 16px; max-width: none; }
+  .about-chips { margin-top: 24px; }
+
+  .about img { display: none; }
+  .about .about-penguin-landed {
+    display: block;
+    position: static;
+    width: 140px;
+    margin: 32px auto 0;
+  }
+}
