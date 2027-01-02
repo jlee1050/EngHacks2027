@@ -124,6 +124,12 @@
   width: calc(304 * var(--u));
 }
 
+.hero-slope {
+  left: 0;
+  top: calc(630 * var(--u));
+  width: 100%;
+}
+
 .hero-text {
   position: relative;
   z-index: 1;

@@ -4,7 +4,7 @@
   position: relative;
   overflow: hidden;
   height: calc(900 * var(--u));
-  background: linear-gradient(to bottom, #EAF7FF 0%, #F4FAFF 60%, #DCEEFC 100%);
+  background: linear-gradient(to bottom, #FAFDFF 0%, #D9EDFB 77%, #D9EDFB 100%);
 }
 
 .about img {
@@ -48,9 +48,9 @@
 }
 
 .about-penguin-slide {
-  left: calc(450 * var(--u));
-  top: calc(116 * var(--u));
-  width: calc(381 * var(--u));
+  left: calc(470 * var(--u));
+  top: calc(30 * var(--u));
+  width: calc(260 * var(--u));
 }
 
 .about-penguin-landed {
@@ -65,12 +65,39 @@
 
 .about-tree-1 { left: calc(9 * var(--u)); top: calc(583 * var(--u)); width: calc(102 * var(--u)); }
 .about-tree-2 { left: calc(113 * var(--u)); top: calc(644 * var(--u)); width: calc(75 * var(--u)); }
-.about-tree-3 { left: calc(1242 * var(--u)); top: calc(595 * var(--u)); width: calc(95 * var(--u)); }
-.about-tree-4 { left: calc(1346 * var(--u)); top: calc(656 * var(--u)); width: calc(68 * var(--u)); }
-.about-tree-5 { left: calc(1179 * var(--u)); top: calc(654 * var(--u)); width: calc(61 * var(--u)); }
 .about-tree-6 { left: calc(1239 * var(--u)); top: calc(563 * var(--u)); width: calc(102 * var(--u)); }
 .about-tree-7 { left: calc(1348 * var(--u)); top: calc(580 * var(--u)); width: calc(75 * var(--u)); }
 .about-tree-8 { left: calc(1159 * var(--u)); top: calc(674 * var(--u)); width: calc(61 * var(--u)); }
+
+.about { isolation: isolate; }
+
+.about-slope {
+  left: 0;
+  top: calc(-270 * var(--u));
+  width: 100%;
+  z-index: 1;
+}
+
+.about-content,
+.about-penguin-slide,
+.about-tree-6,
+.about-tree-7,
+.about-tree-8 { z-index: 2; }
+
+.about-content { position: absolute; }
+
+.about-puff {
+  position: absolute;
+  z-index: 2;
+  border-radius: 50%;
+  background: white;
+  opacity: 0.85;
+  filter: blur(calc(3 * var(--u)));
+}
+
+.about-puff-1 { left: calc(105 * var(--u)); top: calc(615 * var(--u)); width: calc(90 * var(--u)); height: calc(54 * var(--u)); }
+.about-puff-2 { left: calc(170 * var(--u)); top: calc(590 * var(--u)); width: calc(120 * var(--u)); height: calc(72 * var(--u)); }
+.about-puff-3 { left: calc(290 * var(--u)); top: calc(628 * var(--u)); width: calc(80 * var(--u)); height: calc(48 * var(--u)); }
 
 /* Phones: stack the text above one penguin */
 @media (max-width: 700px) {

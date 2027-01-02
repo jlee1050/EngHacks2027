@@ -5,6 +5,7 @@ import mountainsFront from '../assets/hero/mountains-front.svg'
 import hillBack from '../assets/hero/hill-back.svg'
 import hillFront from '../assets/hero/hill-front.svg'
 import penguin from '../assets/hero/penguin.png'
+import slope from '../assets/about/slope-snow.svg'
 
 function Hero() {
     return (
@@ -15,6 +16,7 @@ function Hero() {
             <img src={hillBack} alt="" className="hero-hill-back" />
             <img src={hillFront} alt="" className="hero-hill-front" />
             <img src={penguin} alt="" className="hero-penguin" />
+            <img src={slope} alt="" className="hero-slope" />
 
             <div className="hero-text">
                 <p className="hero-date">MARCH 2027</p>
